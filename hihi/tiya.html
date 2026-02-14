@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be My Valentine? 💕</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="tiyagw.css">
+  
+</head>
+<body>
+    <!-- Floating hearts -->
+    <div class="hearts-bg" id="heartsContainer"></div>
+
+    <!-- Main container -->
+    <div class="container" id="mainContainer">
+        <!-- Question Screen -->
+        <div id="questionScreen">
+            <div class="character">🥺</div>
+            <h1 class="question">Be My Valentine?</h1>
+            <p class="sub-question">Elva Adistiya Candraningtyas 💕</p>
+            
+            <div class="attempt-counter" id="attemptCounter">
+                Percobaan kabur: 0
+            </div>
+
+            <div class="funny-message" id="funnyMessage"></div>
+
+            <div class="buttons" id="buttonsContainer">
+                <button class="btn-yes" onclick="sayYes()">
+                    Yes! 💖
+                </button>
+                <button class="btn-no" id="btnNo" onmouseover="runAway()" ontouchstart="runAway()">
+                    No
+                </button>
+            </div>
+        </div>
+
+        <!-- Success Screen -->
+        <div class="success-screen" id="successScreen">
+            <div class="character">🥰💕</div>
+            <h1 class="success-title">Yayyy! 🎉</h1>
+            <p class="success-message">
+                Aku tau kok kamu pasti bilang YES! 😊<br>
+                Aku bahagia banget kamu mau jadi Valentine-ku! 💖<br><br>
+                <strong style="font-size: 1.3em; color: #d81b60;">I Love You, Elva! 🌹</strong>
+            </p>
+        </div>
+    </div>
+
+    <script src="elvaadistiya.js"></script>
+</body>
+</html>
